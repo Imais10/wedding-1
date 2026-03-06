@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sacramento&display=swap" rel="stylesheet">
+<link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"/>
+
+     
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- AUDIO -->
+<audio id="bg-music" loop>
+  <source src="audio/backsound.mp3" type="audio/mp3">
+</audio>
+
+<!-- MUSIC BUTTON -->
+<div class="music-btn" id="music-btn">
+  <!-- PLAY ICON -->
+  <svg id="icon-play" viewBox="0 0 24 24" fill="currentColor">
+    <polygon points="5,3 19,12 5,21"></polygon>
+  </svg>
+
+  <!-- PAUSE ICON -->
+  <svg id="icon-pause" viewBox="0 0 24 24" fill="currentColor" style="display:none;">
+    <rect x="6" y="4" width="4" height="16"></rect>
+    <rect x="14" y="4" width="4" height="16"></rect>
+  </svg>
+</div>
+
+</head>
+<body>
+    <section id="hero">
+        <div class="hero-content">
+            <h4>Kepada <span>Bapak/Ibu/Saudara/i, </span></h4>
+            <h1 class="gold-text">ALYA<br>&<br>RISMAN</h1>
+            <p>Akan melangsungkan resepsi pernikahan dalam :</p>
+            <div class="countdown">
+                <div id="days" class="timer"></div>
+                <div id="hours" class="timer"></div>
+                <div id="minutes" class="timer"></div>
+                <div id="seconds" class="timer"></div>
+            </div>
+            <div class="countdown">
+                <div class="timer-info">Hari</div>
+                <div class="timer-info">Jam</div>
+                <div class="timer-info">Menit</div>
+                <div class="timer-info">Detik</div>
+            </div>
+            <a href="#home" id="openInvitation">Lihat Undangan</a>
+        </div>
+    </section>
+    
+    <nav>
+        <div class="logo">
+            <h4>Maiss</h4>
+        </div>
+
+        <ul>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#info">INFO</a></li>
+            <li><a href="#story">STORY</a></li>
+            <li><a href="">GALLERY</a></li>
+            <li><a href="">RSVP</a></li>
+            <li><a href="">GIFTS</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <input type="checkbox"/>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    
+    <section id="home" class="home">
+        <div class="container">
+            <div class="row">
+                <h2>Acara Pernikahan</h2>
+                <h3>Diselenggarakan pada 11 April 2026 di Tegal, Jawa Tengah.</h3>
+                <p>Oleh karena itu, dengan segala hormat, kami bermaksud untuk mengundang Bapak/Ibu,Saudara/i, untuk hadir pada acara pernikahan kami.</p>
+            </div>
+
+            <div class="couple">
+                <div class="container">
+                    <div class="row">
+                        <div class="column-text">
+                            <h3>Sis Banda Risman</h3>
+                            <p>Putra dari Bapak Kasmin & Ibu Sairoh</p>
+                        </div>
+                        <div class="column image">
+                            <img src="img/cpp.jpg" alt="Risman Fadillah" class="profil-img">
+                        </div>
+                        
+                        <div class="dan">
+                            <p>&</p>
+                        </div>
+
+                        <div class="column image">
+                            <img src="img/cpw.jpg" alt="Nalia Ismatul Zahra" class="profil-img">
+                        </div>
+                        <div class="column-text">
+                            <h3>Nalia Ismatul Zahra</h3>
+                            <p>Putri dari Bapak Tobi'in & Ibu Jumaetun</p>
+                    </div>
+                </div>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <section id="info" class="info">
+        <div class="container">
+            <div class="row">
+                <div class="col custom-col">
+                    <h2>Informasi Acara</h2>
+                    <p class="alamat">Alamat : Ds. Demangharjo Rt.01/Rw.04 Kec. Warureja Kab. Tegal</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d990.2845693654532!2d109.31583726947382!3d-6.874030668105306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNsKwNTInMjYuNSJTIDEwOcKwMTgnNTkuMyJF!5e0!3m2!1sid!2sid!4v1771826263537!5m2!1sid!2sid" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <a href="https://maps.app.goo.gl/aiozSa34UprTkE4e6" target="_blank" class="btn">Klik untuk membuka peta</a>
+                    <p class="description">Diharapkan untuk tidak salah alamat dan tanggal. Manakala tiba di tujuan namun tidak ada tanda-tanda sedang dilangsungkan pernikahan,<br>boleh jadi Anda salah jadwal atau salah tempat.</p>
+                </div>
+            </div>
+
+            <div class="row2">
+                <div class="col">
+                    <div class="card">
+                        <div class="card-header">AKAD NIKAH</div>
+
+                        <div class="card-body">
+                          <div class="row-card">
+                            <div class="col1">
+                                <i class="fas fa-clock"></i>
+                                <span>08.00 - selesai</span>
+                            </div>
+                            <div class="col2">
+                                <i class="fas fa-calendar"></i>
+                                <span>Sabtu, 11 April 2026</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="card-footer">
+                        Saat acara akad diharapkan untuk kondusif menjaga kekhidmatan dan kekhusyuan seluruh prosesi.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+             <div class="row2">
+                <div class="col">
+                    <div class="card">
+                        <div class="card-header">RESEPSI</div>
+
+                        <div class="card-body">
+                          <div class="row-card">
+                            <div class="col1">
+                                <i class="fas fa-clock"></i>
+                                <span>10.00 - selesai</span>
+                            </div>
+                            <div class="col2">
+                                <i class="fas fa-calendar"></i>
+                                <span>Minggu, 12 April 2026</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="card-footer">
+                        Saat acara resepsi diharapkan untuk menjaga ketertiban selama acara berlangsung.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="story-section" id="story">
+  <div class="overlay"></div>
+
+  <div class="story-title">
+    <span>Bagaimana Cinta Kami Bersemi</span>
+    <h2>Cerita Kami</h2>
+    </div>
+
+  <div class="timeline">
+
+    <div class="timeline-item left">
+      <div class="content">
+        <h3>Pertama Bertemu</h3>
+        <span>November 2024</span>
+        <p>Tidak ada yang menyangka bahwa pertemuan yang sangat singkat akan menjadi awal dari segalanya.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="content">
+        <h3>Lamaran</h3>
+        <span>April 2025</span>
+        <p>Kami memilih untuk melangkah bersama ke fase baru, menyatukan dua hati dalam satu tujuan dan doa.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="content">
+        <h3>Doa Yang Menyatukan</h3>
+        <span>April 2026</span>
+        <p>Kini jarak bukan lagi batas, langkah kia akhirnya sampai pada yang dituju, yaitu ikatan suci pernikahan.</p>
+      </div>
+    </div>
+
+  </div>
+    </section>
+
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="row">
+                <div class="col1">
+                    <span>Memori Kisah Kami</span>
+                    <h2>Galeri Foto</h2>
+                    <div class="photo-gallery">
+                        <img src="img/galeri1.JPG" alt="photo 1">
+                        <img src="img/galeri2.JPG" alt="photo 2">
+                        <img src="img/galeri3.JPG" alt="photo 3">
+                        <img src="img/galeri4.JPG" alt="photo 4">
+                        <img src="img/galeri5.jpg" alt="photo 5">
+                        <img src="img/galeri6.jpg" alt="photo 6">
+                        <img src="img/galeri7.jpg" alt="photo 7">
+                        <img src="img/galeri8.jpg" alt="photo 8">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="rsvp">
+
+<h2>Kirim Pesan</h2>
+
+<div class="rsvp-count">
+<div class="box">
+<h3 id="hadir-count">0</h3>
+<p>Hadir</p>
+</div>
+
+<div class="box">
+<h3 id="tidak-count">0</h3>
+<p>Tidak Hadir</p>
+</div>
+
+<div class="box">
+<h3 id="ragu-count">0</h3>
+<p>Masih Ragu</p>
+</div>
+</div>
+
+<form id="rsvp-form">
+
+<input type="text" id="nama" placeholder="Nama">
+
+<textarea id="ucapan" placeholder="Tulis ucapan..."></textarea>
+
+<select id="status">
+<option value="">Konfirmasi Kehadiran</option>
+<option value="Hadir">Hadir</option>
+<option value="Tidak Hadir">Tidak Hadir</option>
+<option value="Ragu">Masih Ragu</option>
+</select>
+
+<button type="submit">Kirim</button>
+
+</form>
+
+<div id="comment-list"></div>
+
+</section>
+
+    <section class="gifts" id="gifts">
+        <div class="overlay">
+    
+    <div class="gift-card">
+      <p class="subtitle">UNGKAPAN TANDA KASIH</p>
+    <h2>Kirim Hadiah</h2>
+
+    <p class="description">
+      Kehadiran dan doa restu Bapak/Ibu/Saudara/i sudah menjadi kebahagiaan tersendiri bagi kami.
+      Namun apabila berkenan untuk memberikan hadiah, dapat melalui rekening berikut:
+    </p>
+
+      
+    </div>
+    
+
+    <!-- CARD REKENING -->
+    <div class="gift-card">
+      <div class="bank-logo">BCA</div>
+      <p class="account-number" id="rek1">5285121296</p>
+      <p class="account-name">a.n. SIS BANDA RISMAN</p>
+
+      <button onclick="copyRek('rek1')" class="copy-btn">
+        Salin Nomor Rekening
+      </button>
+    </div>
+
+   <div class="gift-card">
+      <div class="bank-logo">MANDIRI</div>
+      <p class="account-number" id="rek2">1390030136141</p>
+      <p class="account-name">a.n. NALIA ISMATUL ZAHRA</p>
+
+      <button onclick="copyRek('rek2')" class="copy-btn">
+        Salin Nomor Rekening
+      </button>
+    </div>
+
+  </div>
+    </div>
+    </section>
+
+ 
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="fot">
+                    <small class="block">&copy; 2026 MaIs Wedding. All Rights Reserved.</small>
+                    <small class="block">Desain by <a href="https://instagram.com/10.ma_is">@10.ma_is</a>.</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+   
+</body>
+<script src="script.js"></script>
+</html>
+
+
